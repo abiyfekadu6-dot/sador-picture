@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moment Live Streaming – Live streaming, photography and video</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hd"><div class="wrap">
+ <a class="logo" href="#top">Moment Live Streaming</a>
+ <nav><a href="#work">Work</a><a href="#live">Live</a><a href="#services">Services</a><a href="#about">About</a><a class="cta" href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+ <img class="hero-image" src="images/work-01.jpg" alt="Newly married couple in a garden">
+ <div class="wrap">
+  <h1>Moments worth<br>keeping. And<br>sharing live.</h1>
+  <p>Live streaming, photography and videography from Ethiopia.</p>
+  <a class="btn" href="#work">See our work</a><a class="btn ghost" href="#contact">Contact us</a>
+ </div>
+</section>
+
+<section id="work"><div class="wrap">
+ <h2>Our work</h2>
+ <p class="sub">Photos from weddings, celebrations, events and brands.</p>
+ <div class="filters" role="group" aria-label="Filter work">
+  <button type="button" data-f="all" aria-pressed="true">All</button>
+  <button type="button" data-f="photo" aria-pressed="false">Photos</button>
+ </div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="live"><div class="wrap live-grid">
+ <div>
+  <div class="player" id="player" aria-label="Live stream player">
+   <div class="onair"><i class="lamp"></i><span id="airText">Off air</span></div>
+   <div class="off" id="offScreen"><strong>No stream right now</strong><span>Watch here when we go live.</span></div>
+  </div>
+ </div>
+ <div>
+  <h2>Live streaming</h2>
+  <p class="sub">We broadcast your event to YouTube, Facebook or TikTok with several cameras and checked sound.</p>
+  <div id="moments"></div>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <h2>Services</h2>
+ <p class="sub">Everything from the shoot to the final edit, in one team.</p>
+ <div class="services">
+  <div><h3>Photography</h3><p>Portraits, events and weddings, delivered edited and ready to share.</p></div>
+  <div><h3>Videography</h3><p>Cinematic video for brands, ceremonies and music.</p></div>
+  <div><h3>Live streaming</h3><p>Multi-camera broadcasts of your moment to people anywhere.</p></div>
+  <div><h3>Video editing</h3><p>Cuts, colour and sound for footage you already have.</p></div>
+  <div><h3>Photo editing</h3><p>Retouching and colour work that keeps people looking like themselves.</p></div>
+ </div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+ <div class="portrait" id="portrait">Your picture here</div>
+ <div>
+  <h2>A team that stays calm when the lights go on</h2>
+  <p>Moment Live Streaming is a team of photographers, videographers, editors and designers based in Ethiopia. We plan every shoot and every broadcast in advance, so on the day you can be present in your own moment.</p>
+  <p>From a family wedding to a multi-camera conference, we bring professional equipment, a clear plan and people who care how it turns out.</p>
+ </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <h2>Contact us</h2>
+ <p class="sub">Tell us your date and what you need. We reply as soon as we can.</p>
+ <div class="contact">
+  <div class="ways" id="ways"></div>
+  <form id="form">
+   <label>Name<input name="name" required autocomplete="name"></label>
+   <label>Email or phone<input name="contact" required></label>
+   <label>Service
+    <select name="service"><option>Photography</option><option>Videography</option><option>Live streaming</option><option>Video editing</option><option>Photo editing</option></select>
+   </label>
+   <label>Message<textarea name="message" required></textarea></label>
+   <button class="btn" type="submit">Send message</button>
+   <p id="status" role="status"></p>
+  </form>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <span>© Moment Live Streaming</span>
+ <span>Live streaming · Photography · Video</span>
+</div></footer>
+<a class="float" href="#contact">Contact us</a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Preview"><button type="button" id="lbx" aria-label="Close">×</button><div id="lbc"></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
